@@ -2,4 +2,4 @@ KontrolWP - Kontrol Wordpress Developer Kit is an advanced Wordpress plugin for 
 
 Ever wanted to just install just one Wordpress plugin in order to whip out an awesome custom CMS or blog for a client quickly and easily? We know we did! This plugin is made by developers, for developers.
 
-View our screenshots for a quick peek of what Kontrol can do at [http://wordpress.org/extend/plugins/kontrol-developer-kit/screenshots/](http://wordpress.org/extend/plugins/kontrol-developer-kit/screenshots/)
+View our screenshots for a quick peek of what Kontrol can do at [http://www.kontrolwp.com/features/screenshots/](http://www.kontrolwp.com/features/screenshots/)
